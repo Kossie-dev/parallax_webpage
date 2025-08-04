@@ -1,0 +1,7 @@
+# Ignore node_modules, OS files, and IDE settings
+node_modules/
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+.env
